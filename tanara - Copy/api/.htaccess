@@ -1,0 +1,2 @@
+# Meneruskan header Authorization ke PHP (dibutuhkan di sebagian konfigurasi Apache/XAMPP)
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
